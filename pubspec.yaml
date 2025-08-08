@@ -1,0 +1,51 @@
+name: liveswap
+description: "A new Flutter project."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.16.0 
+  firebase_storage: ^11.6.0
+  cloud_firestore: ^4.13.1
+  image_picker: ^1.0.7
+  video_player: ^2.7.0
+  camera: ^0.10.5+9         
+  path_provider: ^2.1.2
+  google_maps_flutter: ^2.5.0
+  geolocator: ^11.0.0
+  geocoding: ^2.1.0
+  video_thumbnail: ^0.5.3
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # ✅ 앱 아이콘 생성을 위한 추가 설정 (명령어로 아이콘 생성 가능)
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  # ✅ 앱에서 사용하는 로고 이미지 (Splash, Login, AppBar 등)
+  assets:
+    - assets/images/logo.png
+
+  # 📌 폰트 예시 (필요 시 추가)
+  # fonts:
+  #   - family: CustomFont
+  #     fonts:
+  #       - asset: fonts/CustomFont-Regular.ttf
+
+# ✅ 앱 아이콘 자동 생성을 위한 설정
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png" # 👈 사용할 로고 경로
